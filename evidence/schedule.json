@@ -1,0 +1,82 @@
+[
+  {
+    "tech": "T01",
+    "slot": "09:00",
+    "reason": "Key was outside the 1, 2, or 3 menu, so the booking is unconfirmed.",
+    "customer": "M01",
+    "visit_id": "V01",
+    "status": "held"
+  },
+  {
+    "tech": "T01",
+    "slot": "11:00",
+    "reason": "No answer was received, so the booking needs follow-up.",
+    "customer": "M02",
+    "visit_id": "V02",
+    "status": "held"
+  },
+  {
+    "tech": "T01",
+    "slot": "14:00",
+    "reason": "Highest-ranked eligible waiting customer for the released time.",
+    "customer": "W01",
+    "visit_id": null,
+    "status": "waitlist_offer"
+  },
+  {
+    "tech": "T01",
+    "slot": "16:00",
+    "reason": "An appliance problem, landmark, or exact slot is missing.",
+    "customer": "M04",
+    "visit_id": "V04",
+    "status": "held"
+  },
+  {
+    "tech": "T02",
+    "slot": "09:00",
+    "reason": "No technician is free at 11:00. The original slot is held.",
+    "customer": "M05",
+    "visit_id": "V05",
+    "status": "held"
+  },
+  {
+    "tech": "T02",
+    "slot": "11:00",
+    "reason": "Customer indicated a possible appliance hazard.",
+    "customer": "M06",
+    "visit_id": "V06",
+    "status": "held"
+  },
+  {
+    "tech": "T02",
+    "slot": "14:00",
+    "reason": "The FAQ and price list did not cover the question.",
+    "customer": "M07",
+    "visit_id": "V07",
+    "status": "held"
+  },
+  {
+    "tech": "T03",
+    "slot": "09:00",
+    "reason": "Customer withdrew consent for future calls.",
+    "customer": "M08",
+    "visit_id": "V08",
+    "status": "held"
+  },
+  {
+    "tech": "T03",
+    "slot": "11:00",
+    "reason": "Customer confirmed the existing slot and provided complete details.",
+    "customer": "M09",
+    "visit_id": "V09",
+    "status": "confirmed"
+  },
+  {
+    "tech": "T03",
+    "slot": "14:00",
+    "reason": "Highest-ranked eligible waiting customer for the released time.",
+    "customer": "W02",
+    "visit_id": null,
+    "status": "waitlist_offer"
+  }
+]

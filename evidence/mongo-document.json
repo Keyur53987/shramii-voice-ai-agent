@@ -1,0 +1,31 @@
+{
+  "_id": "01a2bbc6-90c9-7630-baea-677c6ec704b1",
+  "service_date": "2030-05-14",
+  "case_id": "C06",
+  "visit_id": "V06",
+  "transcript": {
+    "agent_messages": [
+      "Press 1 to confirm tomorrow's visit, 2 to cancel, 3 to reschedule.",
+      "Thanks. Let's confirm the visit details.",
+      "Please share the appliance problem, a nearby landmark and your preferred time."
+    ],
+    "customer_key": "1",
+    "customer_reply": "Problem: burning smell from the appliance; Landmark: Oak School; Slot: 11:00"
+  },
+  "extracted_details": {
+    "appliance_problem": "burning smell from the appliance",
+    "landmark": "Oak School",
+    "preferred_slot": "11:00",
+    "intent": "none",
+    "urgent": true,
+    "customer_question": null
+  },
+  "faq": null,
+  "call_outcome": "confirm",
+  "action": "urgent_review",
+  "reason": "Customer indicated a possible appliance hazard.",
+  "handoff": {
+    "priority": "urgent",
+    "reason": "Customer indicated a possible appliance hazard."
+  }
+}

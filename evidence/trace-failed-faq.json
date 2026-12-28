@@ -1,0 +1,216 @@
+{
+  "langsmith_url": null,
+  "runs": [
+    {
+      "id": "01a2bbc6-90d1-7b83-a381-657fe0049a87",
+      "name": "repair_call",
+      "start_time": "2026-12-28 08:31:22.321922+00:00",
+      "run_type": "chain",
+      "end_time": "2026-12-28 08:31:22.321922+00:00",
+      "extra": {},
+      "error": null,
+      "serialized": null,
+      "events": [],
+      "inputs": {
+        "case_id": "C07"
+      },
+      "outputs": {
+        "call_outcome": "confirm",
+        "initial_action": "faq_review"
+      },
+      "reference_example_id": null,
+      "parent_run_id": null,
+      "tags": [],
+      "session_name": "shramii-voice-ai-demo",
+      "session_id": null,
+      "dotted_order": "20261228T083122321922Z01a2bbc6-90d1-7b83-a381-657fe0049a87",
+      "trace_id": "01a2bbc6-90d1-7b83-a381-657fe0049a87",
+      "dangerously_allow_filesystem": false,
+      "replicas": []
+    },
+    {
+      "id": "01a2bbc6-90d1-7bc2-b8dd-9ed05ec72144",
+      "name": "call",
+      "start_time": "2026-12-28 08:31:22.321922+00:00",
+      "run_type": "chain",
+      "end_time": "2026-12-28 08:31:22.321922+00:00",
+      "extra": {},
+      "error": null,
+      "serialized": null,
+      "events": [],
+      "inputs": {
+        "case_id": "C07"
+      },
+      "outputs": {
+        "call_outcome": "confirm",
+        "messages": [
+          "Press 1 to confirm tomorrow's visit, 2 to cancel, 3 to reschedule.",
+          "Thanks. Let's confirm the visit details."
+        ]
+      },
+      "reference_example_id": null,
+      "parent_run_id": "01a2bbc6-90d1-7b83-a381-657fe0049a87",
+      "tags": [],
+      "session_name": "shramii-voice-ai-demo",
+      "session_id": null,
+      "dotted_order": "20261228T083122321922Z01a2bbc6-90d1-7b83-a381-657fe0049a87.20261228T083122321922Z01a2bbc6-90d1-7bc2-b8dd-9ed05ec72144",
+      "trace_id": "01a2bbc6-90d1-7b83-a381-657fe0049a87",
+      "dangerously_allow_filesystem": false,
+      "replicas": []
+    },
+    {
+      "id": "01a2bbc6-90d1-7eb1-a826-178f14e02bf9",
+      "name": "detail",
+      "start_time": "2026-12-28 08:31:22.321922+00:00",
+      "run_type": "chain",
+      "end_time": "2026-12-28 08:31:22.321922+00:00",
+      "extra": {},
+      "error": null,
+      "serialized": null,
+      "events": [],
+      "inputs": {
+        "case_id": "C07"
+      },
+      "outputs": {
+        "details": {
+          "appliance_problem": null,
+          "landmark": null,
+          "preferred_slot": null,
+          "intent": "none",
+          "urgent": false,
+          "customer_question": "How much will the repair cost?"
+        },
+        "messages": [
+          "Press 1 to confirm tomorrow's visit, 2 to cancel, 3 to reschedule.",
+          "Thanks. Let's confirm the visit details.",
+          "Please share the appliance problem, a nearby landmark and your preferred time.",
+          "I don't have that answer. I'll pass it to a person."
+        ],
+        "faq": {
+          "source": null,
+          "answer": "I don't have that answer. I'll pass it to a person."
+        }
+      },
+      "reference_example_id": null,
+      "parent_run_id": "01a2bbc6-90d1-7b83-a381-657fe0049a87",
+      "tags": [],
+      "session_name": "shramii-voice-ai-demo",
+      "session_id": null,
+      "dotted_order": "20261228T083122321922Z01a2bbc6-90d1-7b83-a381-657fe0049a87.20261228T083122321922Z01a2bbc6-90d1-7eb1-a826-178f14e02bf9",
+      "trace_id": "01a2bbc6-90d1-7b83-a381-657fe0049a87",
+      "dangerously_allow_filesystem": false,
+      "replicas": []
+    },
+    {
+      "id": "01a2bbc6-90d1-7862-bff7-bfa3dd21f6a2",
+      "name": "extract_details",
+      "start_time": "2026-12-28 08:31:22.321922+00:00",
+      "run_type": "chain",
+      "end_time": "2026-12-28 08:31:22.321922+00:00",
+      "extra": {},
+      "error": null,
+      "serialized": null,
+      "events": [],
+      "inputs": {
+        "reply": "How much will the repair cost?"
+      },
+      "outputs": {
+        "appliance_problem": null,
+        "landmark": null,
+        "preferred_slot": null,
+        "intent": "none",
+        "urgent": false,
+        "customer_question": "How much will the repair cost?"
+      },
+      "reference_example_id": null,
+      "parent_run_id": "01a2bbc6-90d1-7eb1-a826-178f14e02bf9",
+      "tags": [],
+      "session_name": "shramii-voice-ai-demo",
+      "session_id": null,
+      "dotted_order": "20261228T083122321922Z01a2bbc6-90d1-7b83-a381-657fe0049a87.20261228T083122321922Z01a2bbc6-90d1-7eb1-a826-178f14e02bf9.20261228T083122321922Z01a2bbc6-90d1-7862-bff7-bfa3dd21f6a2",
+      "trace_id": "01a2bbc6-90d1-7b83-a381-657fe0049a87",
+      "dangerously_allow_filesystem": false,
+      "replicas": []
+    },
+    {
+      "id": "01a2bbc6-90d1-7bd0-9a23-09069bba6ccf",
+      "name": "faq_lookup",
+      "start_time": "2026-12-28 08:31:22.321922+00:00",
+      "run_type": "retriever",
+      "end_time": "2026-12-28 08:31:22.321922+00:00",
+      "extra": {},
+      "error": "FaqMiss: No unique FAQ entry supports the question",
+      "serialized": null,
+      "events": [],
+      "inputs": {
+        "question": "How much will the repair cost?"
+      },
+      "outputs": {},
+      "reference_example_id": null,
+      "parent_run_id": "01a2bbc6-90d1-7eb1-a826-178f14e02bf9",
+      "tags": [],
+      "session_name": "shramii-voice-ai-demo",
+      "session_id": null,
+      "dotted_order": "20261228T083122321922Z01a2bbc6-90d1-7b83-a381-657fe0049a87.20261228T083122321922Z01a2bbc6-90d1-7eb1-a826-178f14e02bf9.20261228T083122321922Z01a2bbc6-90d1-7bd0-9a23-09069bba6ccf",
+      "trace_id": "01a2bbc6-90d1-7b83-a381-657fe0049a87",
+      "dangerously_allow_filesystem": false,
+      "replicas": []
+    },
+    {
+      "id": "01a2bbc6-90d1-7d50-8939-9cc9be34f671",
+      "name": "decide",
+      "start_time": "2026-12-28 08:31:22.321922+00:00",
+      "run_type": "chain",
+      "end_time": "2026-12-28 08:31:22.321922+00:00",
+      "extra": {},
+      "error": null,
+      "serialized": null,
+      "events": [],
+      "inputs": {
+        "case_id": "C07"
+      },
+      "outputs": {
+        "action": "faq_review",
+        "reason": "The FAQ and price list did not cover the question."
+      },
+      "reference_example_id": null,
+      "parent_run_id": "01a2bbc6-90d1-7b83-a381-657fe0049a87",
+      "tags": [],
+      "session_name": "shramii-voice-ai-demo",
+      "session_id": null,
+      "dotted_order": "20261228T083122321922Z01a2bbc6-90d1-7b83-a381-657fe0049a87.20261228T083122321922Z01a2bbc6-90d1-7d50-8939-9cc9be34f671",
+      "trace_id": "01a2bbc6-90d1-7b83-a381-657fe0049a87",
+      "dangerously_allow_filesystem": false,
+      "replicas": []
+    },
+    {
+      "id": "01a2bbc6-90d1-7691-8330-e66bed5e884b",
+      "name": "handoff",
+      "start_time": "2026-12-28 08:31:22.321922+00:00",
+      "run_type": "chain",
+      "end_time": "2026-12-28 08:31:22.321922+00:00",
+      "extra": {},
+      "error": null,
+      "serialized": null,
+      "events": [],
+      "inputs": {
+        "case_id": "C07"
+      },
+      "outputs": {
+        "handoff": {
+          "priority": "normal",
+          "reason": "The FAQ and price list did not cover the question."
+        }
+      },
+      "reference_example_id": null,
+      "parent_run_id": "01a2bbc6-90d1-7b83-a381-657fe0049a87",
+      "tags": [],
+      "session_name": "shramii-voice-ai-demo",
+      "session_id": null,
+      "dotted_order": "20261228T083122321922Z01a2bbc6-90d1-7b83-a381-657fe0049a87.20261228T083122321922Z01a2bbc6-90d1-7691-8330-e66bed5e884b",
+      "trace_id": "01a2bbc6-90d1-7b83-a381-657fe0049a87",
+      "dangerously_allow_filesystem": false,
+      "replicas": []
+    }
+  ]
+}

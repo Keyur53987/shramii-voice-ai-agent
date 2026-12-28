@@ -1,0 +1,172 @@
+[
+  {
+    "id": "01a2bbc6-90da-7562-94d1-28fa989018ff",
+    "name": "build_schedule",
+    "start_time": "2026-12-28 08:31:22.330353+00:00",
+    "run_type": "chain",
+    "end_time": "2026-12-28 08:31:22.330353+00:00",
+    "extra": {},
+    "error": null,
+    "serialized": null,
+    "events": [],
+    "inputs": {
+      "case_ids": [
+        "C01",
+        "C02",
+        "C03",
+        "C04",
+        "C05",
+        "C06",
+        "C07",
+        "C08",
+        "C09",
+        "C10"
+      ]
+    },
+    "outputs": {
+      "schedule": [
+        {
+          "tech": "T01",
+          "slot": "09:00",
+          "reason": "Key was outside the 1, 2, or 3 menu, so the booking is unconfirmed.",
+          "customer": "M01",
+          "visit_id": "V01",
+          "status": "held"
+        },
+        {
+          "tech": "T01",
+          "slot": "11:00",
+          "reason": "No answer was received, so the booking needs follow-up.",
+          "customer": "M02",
+          "visit_id": "V02",
+          "status": "held"
+        },
+        {
+          "tech": "T01",
+          "slot": "14:00",
+          "reason": "Highest-ranked eligible waiting customer for the released time.",
+          "customer": "W01",
+          "visit_id": null,
+          "status": "waitlist_offer"
+        },
+        {
+          "tech": "T01",
+          "slot": "16:00",
+          "reason": "An appliance problem, landmark, or exact slot is missing.",
+          "customer": "M04",
+          "visit_id": "V04",
+          "status": "held"
+        },
+        {
+          "tech": "T02",
+          "slot": "09:00",
+          "reason": "No technician is free at 11:00. The original slot is held.",
+          "customer": "M05",
+          "visit_id": "V05",
+          "status": "held"
+        },
+        {
+          "tech": "T02",
+          "slot": "11:00",
+          "reason": "Customer indicated a possible appliance hazard.",
+          "customer": "M06",
+          "visit_id": "V06",
+          "status": "held"
+        },
+        {
+          "tech": "T02",
+          "slot": "14:00",
+          "reason": "The FAQ and price list did not cover the question.",
+          "customer": "M07",
+          "visit_id": "V07",
+          "status": "held"
+        },
+        {
+          "tech": "T03",
+          "slot": "09:00",
+          "reason": "Customer withdrew consent for future calls.",
+          "customer": "M08",
+          "visit_id": "V08",
+          "status": "held"
+        },
+        {
+          "tech": "T03",
+          "slot": "11:00",
+          "reason": "Customer confirmed the existing slot and provided complete details.",
+          "customer": "M09",
+          "visit_id": "V09",
+          "status": "confirmed"
+        },
+        {
+          "tech": "T03",
+          "slot": "14:00",
+          "reason": "Highest-ranked eligible waiting customer for the released time.",
+          "customer": "W02",
+          "visit_id": null,
+          "status": "waitlist_offer"
+        }
+      ],
+      "decisions": [
+        {
+          "case_id": "C01",
+          "action": "wrong_key",
+          "reason": "Key was outside the 1, 2, or 3 menu, so the booking is unconfirmed."
+        },
+        {
+          "case_id": "C02",
+          "action": "no_answer",
+          "reason": "No answer was received, so the booking needs follow-up."
+        },
+        {
+          "case_id": "C03",
+          "action": "unavailable",
+          "reason": "Customer said nobody would be home for the visit."
+        },
+        {
+          "case_id": "C04",
+          "action": "clarify",
+          "reason": "An appliance problem, landmark, or exact slot is missing."
+        },
+        {
+          "case_id": "C05",
+          "action": "slot_full",
+          "reason": "No technician is free at 11:00. The original slot is held."
+        },
+        {
+          "case_id": "C06",
+          "action": "urgent_review",
+          "reason": "Customer indicated a possible appliance hazard."
+        },
+        {
+          "case_id": "C07",
+          "action": "faq_review",
+          "reason": "The FAQ and price list did not cover the question."
+        },
+        {
+          "case_id": "C08",
+          "action": "opt_out",
+          "reason": "Customer withdrew consent for future calls."
+        },
+        {
+          "case_id": "C09",
+          "action": "confirm",
+          "reason": "Customer confirmed the existing slot and provided complete details."
+        },
+        {
+          "case_id": "C10",
+          "action": "cancel",
+          "reason": "Customer selected cancellation."
+        }
+      ]
+    },
+    "reference_example_id": null,
+    "parent_run_id": null,
+    "tags": [],
+    "session_name": "shramii-voice-ai-demo",
+    "session_id": null,
+    "dotted_order": "20261228T083122330353Z01a2bbc6-90da-7562-94d1-28fa989018ff",
+    "trace_id": "01a2bbc6-90da-7562-94d1-28fa989018ff",
+    "dangerously_allow_filesystem": false,
+    "replicas": []
+  }
+]

@@ -1,0 +1,347 @@
+[
+  {
+    "case": {
+      "id": "C01",
+      "visit_id": "V01",
+      "key": "7",
+      "reply": ""
+    },
+    "visit": {
+      "id": "V01",
+      "customer": "M01",
+      "tech": "T01",
+      "slot": "09:00",
+      "do_not_call": false
+    },
+    "call_outcome": "wrong_key",
+    "messages": [
+      "Press 1 to confirm tomorrow's visit, 2 to cancel, 3 to reschedule.",
+      "That key is invalid. Please choose 1, 2 or 3."
+    ],
+    "action": "wrong_key",
+    "reason": "Key was outside the 1, 2, or 3 menu, so the booking is unconfirmed.",
+    "handoff": {
+      "priority": "normal",
+      "reason": "Key was outside the 1, 2, or 3 menu, so the booking is unconfirmed."
+    },
+    "trace_id": "01a2bbc6-90b8-74c2-9bd8-18b0378df54f"
+  },
+  {
+    "case": {
+      "id": "C02",
+      "visit_id": "V02",
+      "key": null,
+      "reply": ""
+    },
+    "visit": {
+      "id": "V02",
+      "customer": "M02",
+      "tech": "T01",
+      "slot": "11:00",
+      "do_not_call": false
+    },
+    "call_outcome": "no_answer",
+    "messages": [
+      "Press 1 to confirm tomorrow's visit, 2 to cancel, 3 to reschedule.",
+      "No answer recorded."
+    ],
+    "action": "no_answer",
+    "reason": "No answer was received, so the booking needs follow-up.",
+    "handoff": {
+      "priority": "normal",
+      "reason": "No answer was received, so the booking needs follow-up."
+    },
+    "trace_id": "01a2bbc6-90c1-72f2-a105-fcc9cd9a0723"
+  },
+  {
+    "case": {
+      "id": "C03",
+      "visit_id": "V03",
+      "key": "1",
+      "reply": "Actually, I will not be home"
+    },
+    "visit": {
+      "id": "V03",
+      "customer": "M03",
+      "tech": "T01",
+      "slot": "14:00",
+      "do_not_call": false
+    },
+    "call_outcome": "confirm",
+    "messages": [
+      "Press 1 to confirm tomorrow's visit, 2 to cancel, 3 to reschedule.",
+      "Thanks. Let's confirm the visit details.",
+      "Please share the appliance problem, a nearby landmark and your preferred time.",
+      "We won't dispatch a technician for the original time."
+    ],
+    "details": {
+      "appliance_problem": null,
+      "landmark": null,
+      "preferred_slot": null,
+      "intent": "unavailable",
+      "urgent": false,
+      "customer_question": null
+    },
+    "faq": null,
+    "action": "unavailable",
+    "reason": "Customer said nobody would be home for the visit.",
+    "handoff": {
+      "priority": "normal",
+      "reason": "Customer said nobody would be home for the visit."
+    },
+    "trace_id": "01a2bbc6-90c3-79c3-a29b-2e3c14d2648b"
+  },
+  {
+    "case": {
+      "id": "C04",
+      "visit_id": "V04",
+      "key": "3",
+      "reply": "Come sometime after lunch, maybe"
+    },
+    "visit": {
+      "id": "V04",
+      "customer": "M04",
+      "tech": "T01",
+      "slot": "16:00",
+      "do_not_call": false
+    },
+    "call_outcome": "reschedule",
+    "messages": [
+      "Press 1 to confirm tomorrow's visit, 2 to cancel, 3 to reschedule.",
+      "Let's check which times are available.",
+      "Please share the appliance problem, a nearby landmark and your preferred time."
+    ],
+    "details": {
+      "appliance_problem": null,
+      "landmark": null,
+      "preferred_slot": null,
+      "intent": "none",
+      "urgent": false,
+      "customer_question": null
+    },
+    "faq": null,
+    "action": "clarify",
+    "reason": "An appliance problem, landmark, or exact slot is missing.",
+    "handoff": {
+      "priority": "normal",
+      "reason": "An appliance problem, landmark, or exact slot is missing."
+    },
+    "trace_id": "01a2bbc6-90c7-78b1-a7ac-c4a51720cd00"
+  },
+  {
+    "case": {
+      "id": "C05",
+      "visit_id": "V05",
+      "key": "3",
+      "reply": "The fridge is warm; near Green Library; please come at 11 am"
+    },
+    "visit": {
+      "id": "V05",
+      "customer": "M05",
+      "tech": "T02",
+      "slot": "09:00",
+      "do_not_call": false
+    },
+    "call_outcome": "reschedule",
+    "messages": [
+      "Press 1 to confirm tomorrow's visit, 2 to cancel, 3 to reschedule.",
+      "Let's check which times are available.",
+      "Please share the appliance problem, a nearby landmark and your preferred time.",
+      "That time is full. A person will help find another time."
+    ],
+    "details": {
+      "appliance_problem": "The fridge is warm",
+      "landmark": "Green Library",
+      "preferred_slot": "11:00",
+      "intent": "none",
+      "urgent": false,
+      "customer_question": null
+    },
+    "faq": null,
+    "action": "slot_full",
+    "reason": "No technician is free at 11:00. The original slot is held.",
+    "trace_id": "01a2bbc6-90c9-7a60-ab7f-f3dc2c91e4ec",
+    "handoff": {
+      "priority": "normal",
+      "reason": "No technician is free at 11:00. The original slot is held."
+    }
+  },
+  {
+    "case": {
+      "id": "C06",
+      "visit_id": "V06",
+      "key": "1",
+      "reply": "Problem: burning smell from the appliance; Landmark: Oak School; Slot: 11:00"
+    },
+    "visit": {
+      "id": "V06",
+      "customer": "M06",
+      "tech": "T02",
+      "slot": "11:00",
+      "do_not_call": false
+    },
+    "call_outcome": "confirm",
+    "messages": [
+      "Press 1 to confirm tomorrow's visit, 2 to cancel, 3 to reschedule.",
+      "Thanks. Let's confirm the visit details.",
+      "Please share the appliance problem, a nearby landmark and your preferred time."
+    ],
+    "details": {
+      "appliance_problem": "burning smell from the appliance",
+      "landmark": "Oak School",
+      "preferred_slot": "11:00",
+      "intent": "none",
+      "urgent": true,
+      "customer_question": null
+    },
+    "faq": null,
+    "action": "urgent_review",
+    "reason": "Customer indicated a possible appliance hazard.",
+    "handoff": {
+      "priority": "urgent",
+      "reason": "Customer indicated a possible appliance hazard."
+    },
+    "trace_id": "01a2bbc6-90c9-7630-baea-677c6ec704b1"
+  },
+  {
+    "case": {
+      "id": "C07",
+      "visit_id": "V07",
+      "key": "1",
+      "reply": "How much will the repair cost?"
+    },
+    "visit": {
+      "id": "V07",
+      "customer": "M07",
+      "tech": "T02",
+      "slot": "14:00",
+      "do_not_call": false
+    },
+    "call_outcome": "confirm",
+    "messages": [
+      "Press 1 to confirm tomorrow's visit, 2 to cancel, 3 to reschedule.",
+      "Thanks. Let's confirm the visit details.",
+      "Please share the appliance problem, a nearby landmark and your preferred time.",
+      "I don't have that answer. I'll pass it to a person."
+    ],
+    "details": {
+      "appliance_problem": null,
+      "landmark": null,
+      "preferred_slot": null,
+      "intent": "none",
+      "urgent": false,
+      "customer_question": "How much will the repair cost?"
+    },
+    "faq": {
+      "source": null,
+      "answer": "I don't have that answer. I'll pass it to a person."
+    },
+    "action": "faq_review",
+    "reason": "The FAQ and price list did not cover the question.",
+    "handoff": {
+      "priority": "normal",
+      "reason": "The FAQ and price list did not cover the question."
+    },
+    "trace_id": "01a2bbc6-90d1-7b83-a381-657fe0049a87"
+  },
+  {
+    "case": {
+      "id": "C08",
+      "visit_id": "V08",
+      "key": "1",
+      "reply": "Do not call me again"
+    },
+    "visit": {
+      "id": "V08",
+      "customer": "M08",
+      "tech": "T03",
+      "slot": "09:00",
+      "do_not_call": false
+    },
+    "call_outcome": "confirm",
+    "messages": [
+      "Press 1 to confirm tomorrow's visit, 2 to cancel, 3 to reschedule.",
+      "Thanks. Let's confirm the visit details.",
+      "Please share the appliance problem, a nearby landmark and your preferred time.",
+      "We've recorded your request to stop calling."
+    ],
+    "details": {
+      "appliance_problem": null,
+      "landmark": null,
+      "preferred_slot": null,
+      "intent": "opt_out",
+      "urgent": false,
+      "customer_question": null
+    },
+    "faq": null,
+    "action": "opt_out",
+    "reason": "Customer withdrew consent for future calls.",
+    "handoff": {
+      "priority": "normal",
+      "reason": "Customer withdrew consent for future calls."
+    },
+    "trace_id": "01a2bbc6-90d1-7972-9b14-d561f35c50d2"
+  },
+  {
+    "case": {
+      "id": "C09",
+      "visit_id": "V09",
+      "key": "1",
+      "reply": "समस्या: फ्रिज ठंडा नहीं कर रहा; निशानी: नीला स्कूल; समय: सुबह 11 बजे; विज़िट शुल्क कितना है?"
+    },
+    "visit": {
+      "id": "V09",
+      "customer": "M09",
+      "tech": "T03",
+      "slot": "11:00",
+      "do_not_call": false
+    },
+    "call_outcome": "confirm",
+    "messages": [
+      "Press 1 to confirm tomorrow's visit, 2 to cancel, 3 to reschedule.",
+      "Thanks. Let's confirm the visit details.",
+      "Please share the appliance problem, a nearby landmark and your preferred time.",
+      "The mock inspection visit fee is ₹299. / जांच विज़िट का शुल्क ₹299 है।",
+      "Your 11:00 visit is confirmed."
+    ],
+    "details": {
+      "appliance_problem": "फ्रिज ठंडा नहीं कर रहा",
+      "landmark": "नीला स्कूल",
+      "preferred_slot": "11:00",
+      "intent": "none",
+      "urgent": false,
+      "customer_question": "विज़िट शुल्क कितना है?"
+    },
+    "faq": {
+      "source": "fee-inspection",
+      "answer": "The mock inspection visit fee is ₹299. / जांच विज़िट का शुल्क ₹299 है।"
+    },
+    "action": "confirm",
+    "reason": "Customer confirmed the existing slot and provided complete details.",
+    "trace_id": "01a2bbc6-90d1-7871-a958-37a78c1e0591"
+  },
+  {
+    "case": {
+      "id": "C10",
+      "visit_id": "V10",
+      "key": "2",
+      "reply": ""
+    },
+    "visit": {
+      "id": "V10",
+      "customer": "M10",
+      "tech": "T03",
+      "slot": "14:00",
+      "do_not_call": false
+    },
+    "call_outcome": "cancel",
+    "messages": [
+      "Press 1 to confirm tomorrow's visit, 2 to cancel, 3 to reschedule.",
+      "Your visit will be cancelled.",
+      "We won't dispatch a technician for the original time."
+    ],
+    "action": "cancel",
+    "reason": "Customer selected cancellation.",
+    "trace_id": "01a2bbc6-90d1-7fc3-b94a-b763e4dcb41c"
+  }
+]

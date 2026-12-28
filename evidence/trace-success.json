@@ -1,0 +1,191 @@
+{
+  "langsmith_url": null,
+  "runs": [
+    {
+      "id": "01a2bbc6-90d1-7871-a958-37a78c1e0591",
+      "name": "repair_call",
+      "start_time": "2026-12-28 08:31:22.321922+00:00",
+      "run_type": "chain",
+      "end_time": "2026-12-28 08:31:22.321922+00:00",
+      "extra": {},
+      "error": null,
+      "serialized": null,
+      "events": [],
+      "inputs": {
+        "case_id": "C09"
+      },
+      "outputs": {
+        "call_outcome": "confirm",
+        "initial_action": "confirm"
+      },
+      "reference_example_id": null,
+      "parent_run_id": null,
+      "tags": [],
+      "session_name": "shramii-voice-ai-demo",
+      "session_id": null,
+      "dotted_order": "20261228T083122321922Z01a2bbc6-90d1-7871-a958-37a78c1e0591",
+      "trace_id": "01a2bbc6-90d1-7871-a958-37a78c1e0591",
+      "dangerously_allow_filesystem": false,
+      "replicas": []
+    },
+    {
+      "id": "01a2bbc6-90d1-7100-934f-ba0b87f7960d",
+      "name": "call",
+      "start_time": "2026-12-28 08:31:22.321922+00:00",
+      "run_type": "chain",
+      "end_time": "2026-12-28 08:31:22.321922+00:00",
+      "extra": {},
+      "error": null,
+      "serialized": null,
+      "events": [],
+      "inputs": {
+        "case_id": "C09"
+      },
+      "outputs": {
+        "call_outcome": "confirm",
+        "messages": [
+          "Press 1 to confirm tomorrow's visit, 2 to cancel, 3 to reschedule.",
+          "Thanks. Let's confirm the visit details."
+        ]
+      },
+      "reference_example_id": null,
+      "parent_run_id": "01a2bbc6-90d1-7871-a958-37a78c1e0591",
+      "tags": [],
+      "session_name": "shramii-voice-ai-demo",
+      "session_id": null,
+      "dotted_order": "20261228T083122321922Z01a2bbc6-90d1-7871-a958-37a78c1e0591.20261228T083122321922Z01a2bbc6-90d1-7100-934f-ba0b87f7960d",
+      "trace_id": "01a2bbc6-90d1-7871-a958-37a78c1e0591",
+      "dangerously_allow_filesystem": false,
+      "replicas": []
+    },
+    {
+      "id": "01a2bbc6-90d1-7421-b935-c3549d601fb5",
+      "name": "detail",
+      "start_time": "2026-12-28 08:31:22.321922+00:00",
+      "run_type": "chain",
+      "end_time": "2026-12-28 08:31:22.321922+00:00",
+      "extra": {},
+      "error": null,
+      "serialized": null,
+      "events": [],
+      "inputs": {
+        "case_id": "C09"
+      },
+      "outputs": {
+        "details": {
+          "appliance_problem": "फ्रिज ठंडा नहीं कर रहा",
+          "landmark": "नीला स्कूल",
+          "preferred_slot": "11:00",
+          "intent": "none",
+          "urgent": false,
+          "customer_question": "विज़िट शुल्क कितना है?"
+        },
+        "messages": [
+          "Press 1 to confirm tomorrow's visit, 2 to cancel, 3 to reschedule.",
+          "Thanks. Let's confirm the visit details.",
+          "Please share the appliance problem, a nearby landmark and your preferred time.",
+          "The mock inspection visit fee is ₹299. / जांच विज़िट का शुल्क ₹299 है।",
+          "Your 11:00 visit is confirmed."
+        ],
+        "faq": {
+          "source": "fee-inspection",
+          "answer": "The mock inspection visit fee is ₹299. / जांच विज़िट का शुल्क ₹299 है।"
+        }
+      },
+      "reference_example_id": null,
+      "parent_run_id": "01a2bbc6-90d1-7871-a958-37a78c1e0591",
+      "tags": [],
+      "session_name": "shramii-voice-ai-demo",
+      "session_id": null,
+      "dotted_order": "20261228T083122321922Z01a2bbc6-90d1-7871-a958-37a78c1e0591.20261228T083122321922Z01a2bbc6-90d1-7421-b935-c3549d601fb5",
+      "trace_id": "01a2bbc6-90d1-7871-a958-37a78c1e0591",
+      "dangerously_allow_filesystem": false,
+      "replicas": []
+    },
+    {
+      "id": "01a2bbc6-90d1-7ee3-bf66-455c28714237",
+      "name": "extract_details",
+      "start_time": "2026-12-28 08:31:22.321922+00:00",
+      "run_type": "chain",
+      "end_time": "2026-12-28 08:31:22.321922+00:00",
+      "extra": {},
+      "error": null,
+      "serialized": null,
+      "events": [],
+      "inputs": {
+        "reply": "समस्या: फ्रिज ठंडा नहीं कर रहा; निशानी: नीला स्कूल; समय: सुबह 11 बजे; विज़िट शुल्क कितना है?"
+      },
+      "outputs": {
+        "appliance_problem": "फ्रिज ठंडा नहीं कर रहा",
+        "landmark": "नीला स्कूल",
+        "preferred_slot": "11:00",
+        "intent": "none",
+        "urgent": false,
+        "customer_question": "विज़िट शुल्क कितना है?"
+      },
+      "reference_example_id": null,
+      "parent_run_id": "01a2bbc6-90d1-7421-b935-c3549d601fb5",
+      "tags": [],
+      "session_name": "shramii-voice-ai-demo",
+      "session_id": null,
+      "dotted_order": "20261228T083122321922Z01a2bbc6-90d1-7871-a958-37a78c1e0591.20261228T083122321922Z01a2bbc6-90d1-7421-b935-c3549d601fb5.20261228T083122321922Z01a2bbc6-90d1-7ee3-bf66-455c28714237",
+      "trace_id": "01a2bbc6-90d1-7871-a958-37a78c1e0591",
+      "dangerously_allow_filesystem": false,
+      "replicas": []
+    },
+    {
+      "id": "01a2bbc6-90d1-7082-a858-21414cae3aa5",
+      "name": "faq_lookup",
+      "start_time": "2026-12-28 08:31:22.321922+00:00",
+      "run_type": "retriever",
+      "end_time": "2026-12-28 08:31:22.321922+00:00",
+      "extra": {},
+      "error": null,
+      "serialized": null,
+      "events": [],
+      "inputs": {
+        "question": "विज़िट शुल्क कितना है?"
+      },
+      "outputs": {
+        "source": "fee-inspection",
+        "answer": "The mock inspection visit fee is ₹299. / जांच विज़िट का शुल्क ₹299 है।"
+      },
+      "reference_example_id": null,
+      "parent_run_id": "01a2bbc6-90d1-7421-b935-c3549d601fb5",
+      "tags": [],
+      "session_name": "shramii-voice-ai-demo",
+      "session_id": null,
+      "dotted_order": "20261228T083122321922Z01a2bbc6-90d1-7871-a958-37a78c1e0591.20261228T083122321922Z01a2bbc6-90d1-7421-b935-c3549d601fb5.20261228T083122321922Z01a2bbc6-90d1-7082-a858-21414cae3aa5",
+      "trace_id": "01a2bbc6-90d1-7871-a958-37a78c1e0591",
+      "dangerously_allow_filesystem": false,
+      "replicas": []
+    },
+    {
+      "id": "01a2bbc6-90d1-7f73-bb3d-35785bcfd144",
+      "name": "decide",
+      "start_time": "2026-12-28 08:31:22.321922+00:00",
+      "run_type": "chain",
+      "end_time": "2026-12-28 08:31:22.321922+00:00",
+      "extra": {},
+      "error": null,
+      "serialized": null,
+      "events": [],
+      "inputs": {
+        "case_id": "C09"
+      },
+      "outputs": {
+        "action": "confirm",
+        "reason": "Customer supplied the required visit details."
+      },
+      "reference_example_id": null,
+      "parent_run_id": "01a2bbc6-90d1-7871-a958-37a78c1e0591",
+      "tags": [],
+      "session_name": "shramii-voice-ai-demo",
+      "session_id": null,
+      "dotted_order": "20261228T083122321922Z01a2bbc6-90d1-7871-a958-37a78c1e0591.20261228T083122321922Z01a2bbc6-90d1-7f73-bb3d-35785bcfd144",
+      "trace_id": "01a2bbc6-90d1-7871-a958-37a78c1e0591",
+      "dangerously_allow_filesystem": false,
+      "replicas": []
+    }
+  ]
+}

@@ -1,0 +1,103 @@
+{
+  "visits": [
+    {
+      "id": "V01",
+      "customer": "M01",
+      "tech": "T01",
+      "slot": "09:00",
+      "do_not_call": false
+    },
+    {
+      "id": "V02",
+      "customer": "M02",
+      "tech": "T01",
+      "slot": "11:00",
+      "do_not_call": false
+    },
+    {
+      "id": "V03",
+      "customer": "M03",
+      "tech": "T01",
+      "slot": "14:00",
+      "do_not_call": false
+    },
+    {
+      "id": "V04",
+      "customer": "M04",
+      "tech": "T01",
+      "slot": "16:00",
+      "do_not_call": false
+    },
+    {
+      "id": "V05",
+      "customer": "M05",
+      "tech": "T02",
+      "slot": "09:00",
+      "do_not_call": false
+    },
+    {
+      "id": "V06",
+      "customer": "M06",
+      "tech": "T02",
+      "slot": "11:00",
+      "do_not_call": false
+    },
+    {
+      "id": "V07",
+      "customer": "M07",
+      "tech": "T02",
+      "slot": "14:00",
+      "do_not_call": false
+    },
+    {
+      "id": "V08",
+      "customer": "M08",
+      "tech": "T03",
+      "slot": "09:00",
+      "do_not_call": false
+    },
+    {
+      "id": "V09",
+      "customer": "M09",
+      "tech": "T03",
+      "slot": "11:00",
+      "do_not_call": false
+    },
+    {
+      "id": "V10",
+      "customer": "M10",
+      "tech": "T03",
+      "slot": "14:00",
+      "do_not_call": false
+    }
+  ],
+  "waitlist": [
+    {
+      "customer": "W01",
+      "slots": [
+        "11:00",
+        "14:00"
+      ]
+    },
+    {
+      "customer": "W02",
+      "slots": [
+        "14:00",
+        "16:00"
+      ]
+    },
+    {
+      "customer": "W03",
+      "slots": [
+        "09:00"
+      ]
+    },
+    {
+      "customer": "W04",
+      "slots": [
+        "09:00",
+        "14:00"
+      ]
+    }
+  ]
+}

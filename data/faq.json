@@ -1,0 +1,36 @@
+[
+  {
+    "id": "fee-inspection",
+    "aliases": [
+      "what is the inspection fee",
+      "what is the visit fee",
+      "विज़िट शुल्क कितना है",
+      "जांच शुल्क कितना है"
+    ],
+    "answer": "The mock inspection visit fee is ₹299. / जांच विज़िट का शुल्क ₹299 है।"
+  },
+  {
+    "id": "policy-payment",
+    "aliases": [
+      "when do i pay",
+      "भुगतान कब करना है"
+    ],
+    "answer": "Pay the inspection fee after the technician completes the inspection. / जांच पूरी होने के बाद शुल्क दें।"
+  },
+  {
+    "id": "range-slots",
+    "aliases": [
+      "what slots are offered",
+      "कौन से समय उपलब्ध हैं"
+    ],
+    "answer": "Standard starts are 09:00, 11:00, 14:00 and 16:00, subject to technician availability. / सामान्य समय 09:00, 11:00, 14:00 और 16:00 हैं।"
+  },
+  {
+    "id": "fee-cancel",
+    "aliases": [
+      "is there a cancellation fee",
+      "क्या रद्द करने का शुल्क है"
+    ],
+    "answer": "The mock cancellation fee before dispatch is ₹0. / प्रस्थान से पहले रद्द करने का शुल्क ₹0 है।"
+  }
+]
